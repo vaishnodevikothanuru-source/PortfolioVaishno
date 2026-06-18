@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.nav {
+  background-color: powderblue;
+  text-align: right;
+  width: 750px;
+  margin: 20px auto;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.card {
+  width: 850px;
+  margin: 20px auto;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.about {
+  background-color: cornsilk;
+}
+
+.skills {
+  background-color: bisque;
+}
+
+.projects {
+  background-color: aquamarine;
+}
+
+.Education {
+  background-color: palegoldenrod;
+}
+
+.Certificate {
+  background-color: plum;
+}
+
+.contact {
+  background-color: azure;
+  text-align: center;
+}
+
+footer {
+  width: 550px;
+  margin: 30px auto;
+  text-align: center;
+  background-color: lavender;
+  border-radius: 5px;
+  padding: 10px;
+}
